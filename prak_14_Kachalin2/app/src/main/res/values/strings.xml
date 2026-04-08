@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">prak_14_kachalin</string>
+    <string name="profile_polz">Профиль пользователя</string>
+    <string name="vxod_no">Вход не выполнен</string>
+    <string name="voiti">Войти</string>
+    <string name="registration">Регистрация</string>
+    <string name="add_bud">Добавить будильник</string>
+    <string name="add_time">16:30</string>
+    <string name="add_date">14.01.2021</string>
+    <string name="add_days">Повторять каждый день</string>
+    <string name="add_day1">Понедельник</string>
+    <string name="add_day2">Вторник</string>
+    <string name="add_day3">Среда</string>
+    <string name="add_day4">Четверг</string>
+    <string name="add_day5">Пятница</string>
+    <string name="add_day6">Суббота</string>
+    <string name="add_day7">Воскресенье</string>
+    <string name="delete_bud">Удалить будильник</string>
+    <string name="add_bud2">Сохранить будильник</string>
+    <string name="add_text_3window">Изменить задачу</string>
+    <string name="add_text_3window2">Заголовок задачи</string>
+    <string name="add_text_3window3">Описание задачи</string>
+    <string name="add_text_3window4">Удалить задачу</string>
+    <string name="add_text_3window5">Записать задачи</string>
+</resources>
